@@ -1,0 +1,12 @@
+{
+  "name": "xapi",
+  "version": "1.0.0",
+  "description": "X/Twitter API v2 CLI tool",
+  "main": "xapi.js",
+  "bin": {
+    "xapi": "./xapi.js"
+  },
+  "type": "commonjs",
+  "keywords": ["twitter", "x", "api", "cli", "social"],
+  "license": "MIT"
+}
